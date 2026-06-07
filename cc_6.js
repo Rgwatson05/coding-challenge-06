@@ -11,7 +11,7 @@ class Employee {
     }
 }
 
-// Manager Class
+// Manager inherits from Employee using extends and super()
 
 class Manager extends Employee {
     constructor(name, department, teamSize) {
